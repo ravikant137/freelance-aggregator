@@ -1,0 +1,23 @@
+# Node/Javascript
+node_modules/
+.next/
+web/out/
+npm-debug.log
+.expo/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.env
+venv/
+env/
+.pytest_cache/
+
+# Databases
+*.sqlite3
+*.db
+
+# OS Files
+.DS_Store
+Thumbs.db

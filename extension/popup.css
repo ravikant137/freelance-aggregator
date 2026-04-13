@@ -1,0 +1,65 @@
+body { 
+    width: 320px; 
+    padding: 20px; 
+    background-color: #0B0C10; /* Dark Theme consistency */
+    color: #F8FAFC; 
+    font-family: -apple-system, system-ui, sans-serif; 
+    margin: 0; 
+}
+.container { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 16px; 
+}
+h2 { 
+    font-size: 16px; 
+    margin: 0; 
+    color: #A855F7; /* Purple Pulse */
+    border-bottom: 1px solid #252830; 
+    padding-bottom: 12px; 
+}
+.title-text { 
+    font-size: 14px; 
+    color: #94A3B8; 
+    font-weight: 600; 
+    line-height: 1.4; 
+    padding: 12px;
+    background-color: #1A1C23;
+    border: 1px solid #252830;
+    border-radius: 8px;
+}
+button { 
+    border: none; 
+    padding: 14px; 
+    border-radius: 12px; 
+    font-weight: bold; 
+    font-size: 14px;
+    cursor: pointer; 
+    transition: all 0.2s; 
+}
+button:disabled { 
+    opacity: 0.5; 
+    cursor: not-allowed; 
+}
+.primary-btn { 
+    background-color: #6366F1; /* Primary Indigo CTA */
+    color: white; 
+}
+.secondary-btn { 
+    background-color: #1A1C23; 
+    border: 1px solid #252830; 
+    color: #F8FAFC; 
+}
+.secondary-btn:hover:not(:disabled) {
+    border-color: #A855F7;
+    color: #A855F7;
+}
+#status { 
+    font-size: 13px; 
+    font-weight: bold; 
+    margin-top: 8px; 
+    text-align: center;
+}
+.success { 
+    color: #10B981; /* Emerald Match */
+}

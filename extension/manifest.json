@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Freelance AI Matcher",
+  "version": "1.0.0",
+  "description": "Send jobs directly from Upwork or LinkedIn to your AI matching engine with 1-click.",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["*://*.upwork.com/*", "*://*.linkedin.com/jobs/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
